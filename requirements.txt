@@ -1,0 +1,11 @@
+# Versions used for the results reported in the paper (Python 3.13).
+# Scores can shift slightly with other scikit-learn versions because
+# HistGradientBoosting uses automatic early stopping.
+numpy==2.5.5
+pandas==2.3.3
+scikit-learn==1.10.0
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib
+cryptography
+jupyter

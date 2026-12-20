@@ -1,0 +1,12 @@
+# Secret key and encrypted artefacts created when the notebook runs. Never commit the key.
+aes_key.bin
+*.enc
+
+# Dataset (download it from the official source, see README)
+wustl_hdrl_2024.csv
+
+# Python / Jupyter / Colab clutter
+__pycache__/
+.ipynb_checkpoints/
+sample_data/
+.env
