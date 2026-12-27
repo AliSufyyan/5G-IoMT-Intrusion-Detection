@@ -8,9 +8,8 @@ This repository holds the code, figures and result tables for our IEEE-style res
 
 ```
 .
-├── Enhanced_Research_Notebook.ipynb   # full experiment, saved with outputs
-├── figures/                           # every figure, as vector PDF and 600 dpi PNG
-├── tables/                            # every result table as CSV (Tables A to J)
+├── WUSTL_HDRL_2024_Notebook.ipynb   # full experiment, saved with outputs
+├── wustl_hdrl_2024.csv                          # dataset
 ├── requirements.txt                   # library versions used for the reported results
 ├── .gitignore                         # keeps the key, encrypted files and the dataset out of git
 └── README.md
